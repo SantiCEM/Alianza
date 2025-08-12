@@ -1,0 +1,3 @@
+npx create-next-app@latest mi-dashboard
+cd mi-dashboard
+git init && git commit -am "init"
